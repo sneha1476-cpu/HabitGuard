@@ -1,11 +1,11 @@
-import 'dart:convert';
+﻿import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class MLService {
   // For a real Android phone:
   // Replace this with your PC's IPv4 address.
 
-  static const String baseUrl = 'http://127.0.0.1:8000';
+  static const String baseUrl = 'https://habitguard-api.onrender.com';
 
   static Future<Map<String, dynamic>> predictRisk({
     required Map<String, dynamic> features,
